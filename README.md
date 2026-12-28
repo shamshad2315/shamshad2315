@@ -72,7 +72,5 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shamshad2315&theme=tokyonight" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamshad2315&layout=compact&theme=tokyonight" />
-</p>
+ 
  
